@@ -116,7 +116,7 @@ export const projects = [
     repoName: "Taskeen",
   },
   {
-    id: 1115445211,
+    id: 1482006621,
     title: "Focus Shield Extension ",
     des: "Block distracting websites with a shared daily focus-time limit, temporary access, and a one-time emergency Firefox extension.",
     img: "/focus-shield.png",
@@ -124,11 +124,11 @@ export const projects = [
     repoName: "focus-shield",
   },
   {
-    id: 1088183640,
-    title: "Banking-Dashboard",
-    des: " Banking dashboard UI built using Next.js, TypeScript, and reusable components without CSS Frameworks for a scalable and maintainable frontend.",
+    id: 1115445211,
+    // title: "Banking-Dashboard",
+    // des: " Banking dashboard UI built using Next.js, TypeScript, and reusable components without CSS Frameworks for a scalable and maintainable frontend.",
     img: "/bank.jpeg",
-    link: "https://banking-dashboard-tau.vercel.app/",
+    // link: "https://banking-dashboard-tau.vercel.app/",
     repoName: "Banking-Dashboard",
   },
   {
